@@ -1,0 +1,143 @@
+* {
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+}
+:root {
+
+}
+.bg{
+   width: 97vw;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 100vh;
+    background-color: aquamarine;
+}
+.wholepage{
+  width: 39vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+  background-color: white;
+  border: 2px solid white;
+border-radius: 10px;
+box-shadow: 1px 1px 1px grey;
+cursor: pointer;
+}
+.fnline{
+    display: flex;
+    font-size: 16px;
+    width:31vw ;
+    height: 12vh;
+    gap: 20px;
+    
+
+   
+}
+.firstnameinput{
+  width: 13vw;
+  height: 5vh;
+  display: flex;
+    align-items: center;
+    justify-content: center; 
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.lastnameinput{
+    width: 15vw;
+  height: 5vh;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+     border-radius: 5px, 5px, 5px, 5px;
+     cursor: pointer;
+}
+.emailinput{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30vw;
+    height: 5vh;
+     border-radius: 5px,5px, 5px, 5px;
+    cursor: pointer;
+}
+.secondline{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 28vw;
+  height: 12vh;
+  gap: 20px;
+}
+.query{
+  width: 14vw;
+  height: 5vh;
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  cursor: pointer;
+  margin-right: 8px;
+}
+input {
+  border-radius: 15px;
+}
+.support{
+ width: 14vw;
+  height: 5vh;
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  margin-top: 23px;
+   border-radius: 5px,5px, 5px, 5px;
+    cursor: pointer;
+}
+.messageinput{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30vw;
+    height: 12vh;
+     border-radius: 5px,5px, 5px, 5px;
+    cursor: pointer;
+}
+.messages{
+    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.consent{
+    margin-top: 25px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    cursor: pointer;
+    width: 78%;
+}
+.submit{
+    border: 1px solid black;
+     margin-top: 25px;
+     width: 30vw;
+     height: 5vh;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px,5px, 5px, 5px;
+    box-shadow: 1px 1px 1px grey;
+    color: white;
+    background-color: blue;
+    cursor: pointer;
+}
+
+.required {
+  color: red;
+}
+
+.consenttoo {
+  margin-left: 20px;
+}
+
